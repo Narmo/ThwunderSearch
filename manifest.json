@@ -13,7 +13,7 @@
     "gecko": {
       "id": "thwundersearch@narmo",
       "strict_min_version": "157.0",
-      "strict_max_version": "161.*"
+      "strict_max_version": "162.*"
     }
   },
   "experiment_apis": {
